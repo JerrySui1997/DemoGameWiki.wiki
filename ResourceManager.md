@@ -14,3 +14,5 @@
 **BroadCastChange**(resourceID changedID) - private    
 * Loop over the entire UIupdater array over multiple frame and update the relevant resource.    
 
+
+You only need to access UpdateResource on collecting node and production node
