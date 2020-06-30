@@ -1,5 +1,3 @@
-# Resource Manager    
-
 ## Variables    
 **resourceID**	ID index    
 **totalResources**	Length of resourceID    
