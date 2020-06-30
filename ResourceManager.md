@@ -11,7 +11,8 @@
 **UpdateResource**(resourceID ID, int value) – public.    
 * Creates a job for updating resource    
 * Ensures Job is complete    
-* Start a coroutine to broadcast the resource change.    
+* Start a coroutine to broadcast the resource change.   
+ 
 **BroadCastChange**(resourceID changedID) - private    
 * Loop over the entire UIupdater array over multiple frame and update the relevant resource.    
 
