@@ -1,0 +1,1 @@
+You only need to access UpdateResource on collecting node and production node
